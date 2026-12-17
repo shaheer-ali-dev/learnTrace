@@ -1,0 +1,1737 @@
+[
+  {
+    "key": "LE-CON-1",
+    "skill_key": "linear_equations.concept",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "Which value of x makes the equation x + 7 = 12 true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "-5",
+        "misconception_tag": "sign_error"
+      },
+      {
+        "id": "C",
+        "text": "19",
+        "misconception_tag": "wrong_inverse_operation"
+      },
+      {
+        "id": "D",
+        "text": "12",
+        "misconception_tag": "guesses_or_copies_given_number"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Subtract 7 from both sides: x = 12 - 7 = 5. Check: 5 + 7 = 12.",
+    "misconception_tags": [
+      "guesses_or_copies_given_number",
+      "sign_error",
+      "wrong_inverse_operation"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-CON-2",
+    "skill_key": "linear_equations.concept",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "What does it mean to solve the equation 3x = 12?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rewrite the left side so that it contains no numbers",
+        "misconception_tag": "confuses_solving_with_simplifying"
+      },
+      {
+        "id": "B",
+        "text": "Replace x with 12",
+        "misconception_tag": "treats_variable_as_given_number"
+      },
+      {
+        "id": "C",
+        "text": "Multiply both sides by 3 to get 36",
+        "misconception_tag": "wrong_inverse_operation"
+      },
+      {
+        "id": "D",
+        "text": "Find the value of x that makes both sides of the equation equal",
+        "misconception_tag": null
+      }
+    ],
+    "answer_key": "D",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Solving means finding the value of the variable that makes the equation true. Here x = 4, because 3 × 4 = 12.",
+    "misconception_tags": [
+      "confuses_solving_with_simplifying",
+      "treats_variable_as_given_number",
+      "wrong_inverse_operation"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-CON-3",
+    "skill_key": "linear_equations.concept",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Which equation has exactly the same solution as 2x + 6 = 14?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x + 3 = 7",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "x + 3 = 14",
+        "misconception_tag": "operation_not_applied_to_every_term"
+      },
+      {
+        "id": "C",
+        "text": "2x = 20",
+        "misconception_tag": "sign_error_moving_constant"
+      },
+      {
+        "id": "D",
+        "text": "x + 6 = 7",
+        "misconception_tag": "operation_not_applied_to_every_term"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "2x + 6 = 14 gives x = 4. Dividing every term by 2 gives x + 3 = 7, which also gives x = 4. The other equations give different solutions.",
+    "misconception_tags": [
+      "operation_not_applied_to_every_term",
+      "sign_error_moving_constant"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-CON-4",
+    "skill_key": "linear_equations.concept",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "mcq",
+    "prompt": "For which values of x is the equation 3(x - 2) = 3x - 6 true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only x = 0",
+        "misconception_tag": "assumes_one_solution_always"
+      },
+      {
+        "id": "B",
+        "text": "No values of x",
+        "misconception_tag": "misreads_identity_as_contradiction"
+      },
+      {
+        "id": "C",
+        "text": "All values of x",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "Only x = 2",
+        "misconception_tag": "assumes_one_solution_always"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Expanding the left side gives 3x - 6, which is identical to the right side. The two sides are equal for every value of x, so this is an identity.",
+    "misconception_tags": [
+      "assumes_one_solution_always",
+      "misreads_identity_as_contradiction"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-APP-1",
+    "skill_key": "linear_equations.application",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "numeric",
+    "prompt": "Solve for x: 3x + 5 = 20.",
+    "options": [],
+    "answer_key": "5",
+    "accepted_answers": [
+      "5"
+    ],
+    "numeric_tolerance": 0.001,
+    "common_wrong_answers": [
+      {
+        "value": "15",
+        "misconception_tag": "stops_before_final_step"
+      },
+      {
+        "value": "25/3",
+        "misconception_tag": "sign_error_moving_constant"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Subtracts 5 from both sides to get 3x = 15",
+        "weight": 0.5
+      },
+      {
+        "criterion": "Divides both sides by 3 to get x = 5",
+        "weight": 0.5
+      }
+    ],
+    "solution": "Subtract 5: 3x = 15. Divide by 3: x = 5. Check: 3(5) + 5 = 20.",
+    "misconception_tags": [
+      "sign_error_moving_constant",
+      "stops_before_final_step"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-APP-2",
+    "skill_key": "linear_equations.application",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Solve for x: 5x - 3 = 2x + 9.",
+    "options": [
+      {
+        "id": "A",
+        "text": "2",
+        "misconception_tag": "sign_error_moving_constant"
+      },
+      {
+        "id": "B",
+        "text": "4",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "12/7",
+        "misconception_tag": "sign_error_moving_variable_term"
+      },
+      {
+        "id": "D",
+        "text": "-4",
+        "misconception_tag": "sign_error_on_both_sides"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Subtract 2x from both sides: 3x - 3 = 9. Add 3: 3x = 12. Divide by 3: x = 4. Check: 5(4) - 3 = 17 and 2(4) + 9 = 17.",
+    "misconception_tags": [
+      "sign_error_moving_constant",
+      "sign_error_moving_variable_term",
+      "sign_error_on_both_sides"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-APP-3",
+    "skill_key": "linear_equations.application",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Solve for x: 4(x + 3) = 2(x - 5) + 6.",
+    "options": [
+      {
+        "id": "A",
+        "text": "8",
+        "misconception_tag": "sign_error_moving_constant"
+      },
+      {
+        "id": "B",
+        "text": "-8",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "-11",
+        "misconception_tag": "drops_a_term"
+      },
+      {
+        "id": "D",
+        "text": "-3.5",
+        "misconception_tag": "distributive_error"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Expand: 4x + 12 = 2x - 10 + 6 = 2x - 4. Subtract 2x: 2x + 12 = -4. Subtract 12: 2x = -16. So x = -8.",
+    "misconception_tags": [
+      "distributive_error",
+      "drops_a_term",
+      "sign_error_moving_constant"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-APP-4",
+    "skill_key": "linear_equations.application",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "Solve for x: (x + 1)/2 + (x - 2)/3 = 4.",
+    "options": [],
+    "answer_key": "5",
+    "accepted_answers": [
+      "5"
+    ],
+    "numeric_tolerance": 0.001,
+    "common_wrong_answers": [
+      {
+        "value": "1",
+        "misconception_tag": "lcd_not_applied_to_every_term"
+      },
+      {
+        "value": "23/5",
+        "misconception_tag": "distributive_error"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Multiplies every term, including 4, by the common denominator 6",
+        "weight": 0.4
+      },
+      {
+        "criterion": "Expands and collects like terms to get 5x - 1 = 24",
+        "weight": 0.3
+      },
+      {
+        "criterion": "Solves to get x = 5",
+        "weight": 0.3
+      }
+    ],
+    "solution": "Multiply every term by 6: 3(x + 1) + 2(x - 2) = 24. Expand: 3x + 3 + 2x - 4 = 24, so 5x - 1 = 24. Then 5x = 25 and x = 5.",
+    "misconception_tags": [
+      "distributive_error",
+      "lcd_not_applied_to_every_term"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-PRO-1",
+    "skill_key": "linear_equations.problem_solving",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "Sara thinks of a number, multiplies it by 4 and then adds 3. The result is 27. What was her number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "7.5",
+        "misconception_tag": "sign_error_moving_constant"
+      },
+      {
+        "id": "C",
+        "text": "3.75",
+        "misconception_tag": "applies_operations_in_wrong_order"
+      },
+      {
+        "id": "D",
+        "text": "24",
+        "misconception_tag": "stops_before_final_step"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Let the number be n. Then 4n + 3 = 27, so 4n = 24 and n = 6.",
+    "misconception_tags": [
+      "applies_operations_in_wrong_order",
+      "sign_error_moving_constant",
+      "stops_before_final_step"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-PRO-2",
+    "skill_key": "linear_equations.problem_solving",
+    "topic_key": "linear_equations",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A taxi charges a fixed fee of Rs 40 plus Rs 30 for every kilometre. Ali's fare was Rs 250. How many kilometres did he travel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "9.67",
+        "misconception_tag": "sign_error_moving_constant"
+      },
+      {
+        "id": "C",
+        "text": "210",
+        "misconception_tag": "stops_before_final_step"
+      },
+      {
+        "id": "D",
+        "text": "8.33",
+        "misconception_tag": "ignores_fixed_part"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Let k be the distance in km. Then 40 + 30k = 250, so 30k = 210 and k = 7.",
+    "misconception_tags": [
+      "ignores_fixed_part",
+      "sign_error_moving_constant",
+      "stops_before_final_step"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-PRO-3",
+    "skill_key": "linear_equations.problem_solving",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "The length of a rectangle is 5 cm more than twice its width. The perimeter is 70 cm. What is the width of the rectangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 cm",
+        "misconception_tag": "perimeter_formula_error"
+      },
+      {
+        "id": "B",
+        "text": "10 cm",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "35 cm",
+        "misconception_tag": "stops_before_final_step"
+      },
+      {
+        "id": "D",
+        "text": "25 cm",
+        "misconception_tag": "answers_a_different_quantity"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Let the width be w, so the length is 2w + 5. Perimeter: 2(w + 2w + 5) = 70, so 3w + 5 = 35 and w = 10 cm. (The length is 25 cm.)",
+    "misconception_tags": [
+      "answers_a_different_quantity",
+      "perimeter_formula_error",
+      "stops_before_final_step"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "LE-PRO-4",
+    "skill_key": "linear_equations.problem_solving",
+    "topic_key": "linear_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "Train A leaves a station at 8:00 and travels at 60 km/h. Train B leaves a second station, 340 km away, at 9:00 and travels towards Train A at 80 km/h. How many hours after 8:00 do the two trains meet?",
+    "options": [],
+    "answer_key": "3",
+    "accepted_answers": [
+      "3"
+    ],
+    "numeric_tolerance": 0.01,
+    "common_wrong_answers": [
+      {
+        "value": "2",
+        "misconception_tag": "answers_time_from_wrong_start"
+      },
+      {
+        "value": "17/7",
+        "misconception_tag": "ignores_head_start"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Defines t as hours after 8:00, so A travels for t hours and B for t - 1 hours",
+        "weight": 0.4
+      },
+      {
+        "criterion": "Forms the equation 60t + 80(t - 1) = 340",
+        "weight": 0.3
+      },
+      {
+        "criterion": "Solves to get t = 3",
+        "weight": 0.3
+      }
+    ],
+    "solution": "Let t be hours after 8:00. Train A travels 60t km and Train B travels 80(t - 1) km. Together they cover 340 km: 60t + 80t - 80 = 340, so 140t = 420 and t = 3 (they meet at 11:00).",
+    "misconception_tags": [
+      "answers_time_from_wrong_start",
+      "ignores_head_start"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-CON-1",
+    "skill_key": "quadratic_equations.concept",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "Which of the following is a quadratic equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x³ - x = 0",
+        "misconception_tag": "treats_any_nonlinear_as_quadratic"
+      },
+      {
+        "id": "B",
+        "text": "2x + 3 = 0",
+        "misconception_tag": "confuses_linear_with_quadratic"
+      },
+      {
+        "id": "C",
+        "text": "x² - 5x + 6 = 0",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "3/x + 2 = 0",
+        "misconception_tag": "treats_any_nonlinear_as_quadratic"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "A quadratic equation has the highest power of x equal to 2. Only x² - 5x + 6 = 0 fits; 2x + 3 is linear, x³ - x is cubic and 3/x + 2 is not a polynomial.",
+    "misconception_tags": [
+      "confuses_linear_with_quadratic",
+      "treats_any_nonlinear_as_quadratic"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-CON-2",
+    "skill_key": "quadratic_equations.concept",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "What does it mean to say that x = 4 is a root of the equation x² - 3x - 4 = 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Substituting x = 4 into the equation makes both sides equal",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "4 is the only solution of the equation",
+        "misconception_tag": "assumes_one_root_only"
+      },
+      {
+        "id": "C",
+        "text": "The constant term of the equation is 4",
+        "misconception_tag": "confuses_root_with_coefficient"
+      },
+      {
+        "id": "D",
+        "text": "The graph of y = x² - 3x - 4 passes through the point (0, 4)",
+        "misconception_tag": "confuses_roots_with_y_intercept"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "A root is a value of x that satisfies the equation: 4² - 3(4) - 4 = 0. The constant term is -4, the graph meets the y-axis at (0, -4), and the equation also has the root x = -1.",
+    "misconception_tags": [
+      "assumes_one_root_only",
+      "confuses_root_with_coefficient",
+      "confuses_roots_with_y_intercept"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-CON-3",
+    "skill_key": "quadratic_equations.concept",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A quadratic equation has roots x = 2 and x = -5. Which could be its factorised form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(x - 2)(x + 5) = 0",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "(x + 2)(x + 5) = 0",
+        "misconception_tag": "reverses_sign_of_roots_when_factorising"
+      },
+      {
+        "id": "C",
+        "text": "(x - 2)(x - 5) = 0",
+        "misconception_tag": "ignores_sign_of_second_root"
+      },
+      {
+        "id": "D",
+        "text": "(x + 2)(x - 5) = 0",
+        "misconception_tag": "reverses_sign_of_roots_when_factorising"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "A root x = r comes from the factor (x - r). So x = 2 gives (x - 2) and x = -5 gives (x + 5).",
+    "misconception_tags": [
+      "ignores_sign_of_second_root",
+      "reverses_sign_of_roots_when_factorising"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-CON-4",
+    "skill_key": "quadratic_equations.concept",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "mcq",
+    "prompt": "Without solving the equation, which statement about x² - 6x + 9 = 0 is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has exactly one repeated real root",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "It has two different real roots",
+        "misconception_tag": "confuses_zero_discriminant_with_positive"
+      },
+      {
+        "id": "C",
+        "text": "It has two roots that are both negative",
+        "misconception_tag": "ignores_sign_pattern_of_roots"
+      },
+      {
+        "id": "D",
+        "text": "It has no real roots",
+        "misconception_tag": "confuses_zero_discriminant_with_negative"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "The discriminant is b² - 4ac = 36 - 36 = 0, so there is exactly one repeated real root. (The expression is (x - 3)², so the root is x = 3, which is positive.)",
+    "misconception_tags": [
+      "confuses_zero_discriminant_with_negative",
+      "confuses_zero_discriminant_with_positive",
+      "ignores_sign_pattern_of_roots"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-APP-1",
+    "skill_key": "quadratic_equations.application",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "Solve x² - 9 = 0.",
+    "options": [
+      {
+        "id": "A",
+        "text": "x = 4.5 or x = -4.5",
+        "misconception_tag": "halves_instead_of_square_root"
+      },
+      {
+        "id": "B",
+        "text": "x = 9",
+        "misconception_tag": "forgets_square_root"
+      },
+      {
+        "id": "C",
+        "text": "x = 3 or x = -3",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "x = 3 only",
+        "misconception_tag": "omits_negative_root"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "x² = 9, so x = ±√9 = 3 or -3.",
+    "misconception_tags": [
+      "forgets_square_root",
+      "halves_instead_of_square_root",
+      "omits_negative_root"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-APP-2",
+    "skill_key": "quadratic_equations.application",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Solve x² + 5x + 6 = 0 by factorising.",
+    "options": [
+      {
+        "id": "A",
+        "text": "x = 2 or x = 3",
+        "misconception_tag": "sign_error_in_roots_from_factors"
+      },
+      {
+        "id": "B",
+        "text": "x = -1 or x = -6",
+        "misconception_tag": "chooses_factor_pair_with_wrong_sum"
+      },
+      {
+        "id": "C",
+        "text": "x = -5 or x = -6",
+        "misconception_tag": "uses_coefficients_directly_as_roots"
+      },
+      {
+        "id": "D",
+        "text": "x = -2 or x = -3",
+        "misconception_tag": null
+      }
+    ],
+    "answer_key": "D",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Find two numbers with product 6 and sum 5: 2 and 3. So (x + 2)(x + 3) = 0, giving x = -2 or x = -3.",
+    "misconception_tags": [
+      "chooses_factor_pair_with_wrong_sum",
+      "sign_error_in_roots_from_factors",
+      "uses_coefficients_directly_as_roots"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-APP-3",
+    "skill_key": "quadratic_equations.application",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Solve 2x² - 7x + 3 = 0.",
+    "options": [
+      {
+        "id": "A",
+        "text": "x = 1/2 or x = 3",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "x = 3/2 or x = 1",
+        "misconception_tag": "chooses_factor_pair_with_wrong_sum"
+      },
+      {
+        "id": "C",
+        "text": "x = 1/2 or x = -3",
+        "misconception_tag": "sign_error_in_roots_from_factors"
+      },
+      {
+        "id": "D",
+        "text": "x = -1/2 or x = -3",
+        "misconception_tag": "sign_error_in_roots_from_factors"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Factorise: 2x² - 7x + 3 = (2x - 1)(x - 3). So 2x - 1 = 0 or x - 3 = 0, giving x = 1/2 or x = 3.",
+    "misconception_tags": [
+      "chooses_factor_pair_with_wrong_sum",
+      "sign_error_in_roots_from_factors"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-APP-4",
+    "skill_key": "quadratic_equations.application",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "Use the quadratic formula to find the larger root of x² - 4x - 3 = 0. Give your answer correct to 2 decimal places.",
+    "options": [],
+    "answer_key": "4.65",
+    "accepted_answers": [
+      "4.65",
+      "2+sqrt(7)"
+    ],
+    "numeric_tolerance": 0.01,
+    "common_wrong_answers": [
+      {
+        "value": "-0.65",
+        "misconception_tag": "gives_smaller_root"
+      },
+      {
+        "value": "3",
+        "misconception_tag": "sign_error_in_discriminant"
+      },
+      {
+        "value": "9.29",
+        "misconception_tag": "forgets_to_divide_by_2a"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Identifies a = 1, b = -4 and c = -3",
+        "weight": 0.25
+      },
+      {
+        "criterion": "Calculates the discriminant b² - 4ac = 28",
+        "weight": 0.25
+      },
+      {
+        "criterion": "Substitutes correctly into x = (-b ± √D) / 2a",
+        "weight": 0.25
+      },
+      {
+        "criterion": "Chooses the larger root and rounds to 4.65",
+        "weight": 0.25
+      }
+    ],
+    "solution": "a = 1, b = -4, c = -3. Discriminant = 16 + 12 = 28. x = (4 ± √28) / 2 = 2 ± √7. The larger root is 2 + √7 ≈ 4.65.",
+    "misconception_tags": [
+      "forgets_to_divide_by_2a",
+      "gives_smaller_root",
+      "sign_error_in_discriminant"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-PRO-1",
+    "skill_key": "quadratic_equations.problem_solving",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "The product of two consecutive positive integers is 56. If the smaller integer is n, which equation represents this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n² = 56",
+        "misconception_tag": "treats_consecutive_as_same_number"
+      },
+      {
+        "id": "B",
+        "text": "2n + 1 = 56",
+        "misconception_tag": "uses_sum_instead_of_product"
+      },
+      {
+        "id": "C",
+        "text": "n² + n - 56 = 0",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "n(n + 2) = 56",
+        "misconception_tag": "confuses_consecutive_with_consecutive_even"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "The integers are n and n + 1, so n(n + 1) = 56. Expanding and rearranging gives n² + n - 56 = 0.",
+    "misconception_tags": [
+      "confuses_consecutive_with_consecutive_even",
+      "treats_consecutive_as_same_number",
+      "uses_sum_instead_of_product"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-PRO-2",
+    "skill_key": "quadratic_equations.problem_solving",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A rectangular garden is 3 m longer than it is wide. Its area is 40 m². What is the width of the garden?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 m",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "37 m",
+        "misconception_tag": "subtracts_instead_of_solving"
+      },
+      {
+        "id": "C",
+        "text": "8 m",
+        "misconception_tag": "answers_a_different_quantity"
+      },
+      {
+        "id": "D",
+        "text": "13.3 m",
+        "misconception_tag": "treats_quadratic_as_linear"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Let the width be w, so w(w + 3) = 40. This gives w² + 3w - 40 = 0, so (w + 8)(w - 5) = 0. A width cannot be negative, so w = 5 m. (The length is 8 m.)",
+    "misconception_tags": [
+      "answers_a_different_quantity",
+      "subtracts_instead_of_solving",
+      "treats_quadratic_as_linear"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-PRO-3",
+    "skill_key": "quadratic_equations.problem_solving",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A ball is thrown upwards. Its height h metres after t seconds is h = 20t - 5t². After how many seconds (t > 0) does the ball return to the ground, h = 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 seconds",
+        "misconception_tag": "confuses_maximum_height_time_with_return_time"
+      },
+      {
+        "id": "B",
+        "text": "20 seconds",
+        "misconception_tag": "takes_coefficient_as_answer"
+      },
+      {
+        "id": "C",
+        "text": "4 seconds",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "0 seconds",
+        "misconception_tag": "gives_trivial_root_ignoring_condition"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Set 20t - 5t² = 0, so 5t(4 - t) = 0. Then t = 0 (the throw) or t = 4. The ball lands after 4 seconds.",
+    "misconception_tags": [
+      "confuses_maximum_height_time_with_return_time",
+      "gives_trivial_root_ignoring_condition",
+      "takes_coefficient_as_answer"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "QE-PRO-4",
+    "skill_key": "quadratic_equations.problem_solving",
+    "topic_key": "quadratic_equations",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "The sum of the squares of two consecutive positive integers is 181. What is the larger integer?",
+    "options": [],
+    "answer_key": "10",
+    "accepted_answers": [
+      "10"
+    ],
+    "numeric_tolerance": 0.001,
+    "common_wrong_answers": [
+      {
+        "value": "9",
+        "misconception_tag": "answers_a_different_quantity"
+      },
+      {
+        "value": "-10",
+        "misconception_tag": "ignores_positive_condition"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Lets the integers be n and n + 1 and forms n² + (n + 1)² = 181",
+        "weight": 0.3
+      },
+      {
+        "criterion": "Rearranges to n² + n - 90 = 0",
+        "weight": 0.3
+      },
+      {
+        "criterion": "Solves to get n = 9 and rejects n = -10",
+        "weight": 0.2
+      },
+      {
+        "criterion": "Gives the larger integer, 10",
+        "weight": 0.2
+      }
+    ],
+    "solution": "n² + (n + 1)² = 181 gives 2n² + 2n + 1 = 181, so n² + n - 90 = 0 and (n + 10)(n - 9) = 0. Since n is positive, n = 9, and the larger integer is 10. Check: 81 + 100 = 181.",
+    "misconception_tags": [
+      "answers_a_different_quantity",
+      "ignores_positive_condition"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-CON-1",
+    "skill_key": "fractions_percentages.concept",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "Which fraction is equivalent to 3/4?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6/7",
+        "misconception_tag": "adds_instead_of_multiplies_for_equivalence"
+      },
+      {
+        "id": "B",
+        "text": "4/5",
+        "misconception_tag": "adds_instead_of_multiplies_for_equivalence"
+      },
+      {
+        "id": "C",
+        "text": "3/8",
+        "misconception_tag": "changes_only_one_part_of_fraction"
+      },
+      {
+        "id": "D",
+        "text": "6/8",
+        "misconception_tag": null
+      }
+    ],
+    "answer_key": "D",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Multiply the numerator and denominator by the same number: 3/4 = (3 × 2)/(4 × 2) = 6/8.",
+    "misconception_tags": [
+      "adds_instead_of_multiplies_for_equivalence",
+      "changes_only_one_part_of_fraction"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-CON-2",
+    "skill_key": "fractions_percentages.concept",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Which of these numbers is the largest: 0.7, 2/3 or 68%?",
+    "options": [
+      {
+        "id": "A",
+        "text": "68%",
+        "misconception_tag": "compares_digits_ignoring_format"
+      },
+      {
+        "id": "B",
+        "text": "They are all equal",
+        "misconception_tag": "believes_close_values_are_equal"
+      },
+      {
+        "id": "C",
+        "text": "0.7",
+        "misconception_tag": null
+      },
+      {
+        "id": "D",
+        "text": "2/3",
+        "misconception_tag": "compares_forms_without_converting"
+      }
+    ],
+    "answer_key": "C",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Convert to percentages: 0.7 = 70%, 2/3 ≈ 66.7% and 68%. The largest is 70%, which is 0.7.",
+    "misconception_tags": [
+      "believes_close_values_are_equal",
+      "compares_digits_ignoring_format",
+      "compares_forms_without_converting"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-CON-3",
+    "skill_key": "fractions_percentages.concept",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Which of these numbers lies between 2/5 and 1/2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9/20",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "1/4",
+        "misconception_tag": "compares_numerators_or_denominators_only"
+      },
+      {
+        "id": "C",
+        "text": "4/10",
+        "misconception_tag": "treats_equivalent_fraction_as_between"
+      },
+      {
+        "id": "D",
+        "text": "3/5",
+        "misconception_tag": "compares_numerators_or_denominators_only"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "2/5 = 8/20 and 1/2 = 10/20, so 9/20 lies between them. 4/10 is equal to 2/5, 3/5 is bigger than 1/2 and 1/4 is smaller than 2/5.",
+    "misconception_tags": [
+      "compares_numerators_or_denominators_only",
+      "treats_equivalent_fraction_as_between"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-CON-4",
+    "skill_key": "fractions_percentages.concept",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "mcq",
+    "prompt": "Which statement about the recurring decimal 0.333... (the digit 3 repeating forever) is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a terminating decimal",
+        "misconception_tag": "confuses_recurring_with_terminating"
+      },
+      {
+        "id": "B",
+        "text": "It is slightly less than 1/3",
+        "misconception_tag": "believes_recurring_decimal_is_approximate"
+      },
+      {
+        "id": "C",
+        "text": "It cannot be written as a fraction",
+        "misconception_tag": "confuses_recurring_with_irrational"
+      },
+      {
+        "id": "D",
+        "text": "It is exactly equal to 1/3",
+        "misconception_tag": null
+      }
+    ],
+    "answer_key": "D",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Let x = 0.333... Then 10x = 3.333..., so 9x = 3 and x = 1/3 exactly. Recurring decimals are rational numbers and do not terminate.",
+    "misconception_tags": [
+      "believes_recurring_decimal_is_approximate",
+      "confuses_recurring_with_irrational",
+      "confuses_recurring_with_terminating"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-APP-1",
+    "skill_key": "fractions_percentages.application",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "numeric",
+    "prompt": "Calculate 1/2 + 1/3. Give your answer as a fraction.",
+    "options": [],
+    "answer_key": "5/6",
+    "accepted_answers": [
+      "5/6",
+      "0.8333"
+    ],
+    "numeric_tolerance": 0.001,
+    "common_wrong_answers": [
+      {
+        "value": "2/5",
+        "misconception_tag": "adds_numerators_and_denominators"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Writes both fractions over the common denominator 6 (3/6 + 2/6)",
+        "weight": 0.5
+      },
+      {
+        "criterion": "Adds the numerators to get 5/6",
+        "weight": 0.5
+      }
+    ],
+    "solution": "The common denominator is 6: 1/2 = 3/6 and 1/3 = 2/6. So 3/6 + 2/6 = 5/6.",
+    "misconception_tags": [
+      "adds_numerators_and_denominators"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-APP-2",
+    "skill_key": "fractions_percentages.application",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "What is 35% of 240?",
+    "options": [
+      {
+        "id": "A",
+        "text": "84",
+        "misconception_tag": null
+      },
+      {
+        "id": "B",
+        "text": "8.4",
+        "misconception_tag": "misplaces_decimal_point"
+      },
+      {
+        "id": "C",
+        "text": "205",
+        "misconception_tag": "subtracts_percentage_as_number"
+      },
+      {
+        "id": "D",
+        "text": "6.86",
+        "misconception_tag": "divides_instead_of_multiplies"
+      }
+    ],
+    "answer_key": "A",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "35% = 0.35, so 0.35 × 240 = 84.",
+    "misconception_tags": [
+      "divides_instead_of_multiplies",
+      "misplaces_decimal_point",
+      "subtracts_percentage_as_number"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-APP-3",
+    "skill_key": "fractions_percentages.application",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "Calculate 2 1/4 × 2/3, where 2 1/4 is a mixed number (two and one quarter).",
+    "options": [
+      {
+        "id": "A",
+        "text": "27/8",
+        "misconception_tag": "divides_instead_of_multiplies"
+      },
+      {
+        "id": "B",
+        "text": "3/2",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "13/6",
+        "misconception_tag": "multiplies_fraction_part_only"
+      },
+      {
+        "id": "D",
+        "text": "19/12",
+        "misconception_tag": "multiplies_whole_part_only"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Convert 2 1/4 to 9/4. Then 9/4 × 2/3 = 18/12 = 3/2.",
+    "misconception_tags": [
+      "divides_instead_of_multiplies",
+      "multiplies_fraction_part_only",
+      "multiplies_whole_part_only"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-APP-4",
+    "skill_key": "fractions_percentages.application",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "Evaluate 3/4 ÷ 5/8 - 1/10. Give your answer as a decimal.",
+    "options": [],
+    "answer_key": "1.1",
+    "accepted_answers": [
+      "1.1",
+      "11/10"
+    ],
+    "numeric_tolerance": 0.001,
+    "common_wrong_answers": [
+      {
+        "value": "59/160",
+        "misconception_tag": "does_not_invert_divisor"
+      },
+      {
+        "value": "10/7",
+        "misconception_tag": "ignores_order_of_operations"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Rewrites the division as multiplication by the reciprocal (3/4 × 8/5)",
+        "weight": 0.4
+      },
+      {
+        "criterion": "Evaluates 3/4 ÷ 5/8 = 6/5 = 1.2",
+        "weight": 0.3
+      },
+      {
+        "criterion": "Subtracts 1/10 to get 1.1",
+        "weight": 0.3
+      }
+    ],
+    "solution": "Division comes before subtraction. 3/4 ÷ 5/8 = 3/4 × 8/5 = 24/20 = 1.2. Then 1.2 - 0.1 = 1.1.",
+    "misconception_tags": [
+      "does_not_invert_divisor",
+      "ignores_order_of_operations"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-PRO-1",
+    "skill_key": "fractions_percentages.problem_solving",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "easy",
+    "difficulty_value": 0.25,
+    "estimated_time_sec": 45,
+    "answer_type": "mcq",
+    "prompt": "In a class of 40 students, 3/8 of the students are girls. How many boys are in the class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5",
+        "misconception_tag": "stops_before_multiplying_by_numerator"
+      },
+      {
+        "id": "B",
+        "text": "25",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "15",
+        "misconception_tag": "answers_a_different_quantity"
+      },
+      {
+        "id": "D",
+        "text": "37",
+        "misconception_tag": "subtracts_numerator_from_total"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Girls: 3/8 of 40 = 15. Boys: 40 - 15 = 25.",
+    "misconception_tags": [
+      "answers_a_different_quantity",
+      "stops_before_multiplying_by_numerator",
+      "subtracts_numerator_from_total"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-PRO-2",
+    "skill_key": "fractions_percentages.problem_solving",
+    "topic_key": "fractions_percentages",
+    "standard_band": "lower_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A shirt costs Rs 2,000. In a sale its price is reduced by 15%. What is the sale price?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs 1,985",
+        "misconception_tag": "subtracts_percentage_as_number"
+      },
+      {
+        "id": "B",
+        "text": "Rs 300",
+        "misconception_tag": "gives_discount_not_new_price"
+      },
+      {
+        "id": "C",
+        "text": "Rs 2,300",
+        "misconception_tag": "adds_instead_of_subtracts"
+      },
+      {
+        "id": "D",
+        "text": "Rs 1,700",
+        "misconception_tag": null
+      }
+    ],
+    "answer_key": "D",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Discount = 15% of 2,000 = 300. Sale price = 2,000 - 300 = Rs 1,700 (or 85% × 2,000).",
+    "misconception_tags": [
+      "adds_instead_of_subtracts",
+      "gives_discount_not_new_price",
+      "subtracts_percentage_as_number"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-PRO-3",
+    "skill_key": "fractions_percentages.problem_solving",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "medium",
+    "difficulty_value": 0.5,
+    "estimated_time_sec": 75,
+    "answer_type": "mcq",
+    "prompt": "A price rises from Rs 800 to Rs 1,000. What is the percentage increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20%",
+        "misconception_tag": "divides_by_new_value_instead_of_original"
+      },
+      {
+        "id": "B",
+        "text": "25%",
+        "misconception_tag": null
+      },
+      {
+        "id": "C",
+        "text": "200%",
+        "misconception_tag": "reports_amount_as_percentage"
+      },
+      {
+        "id": "D",
+        "text": "125%",
+        "misconception_tag": "reports_new_value_as_percentage_of_original"
+      }
+    ],
+    "answer_key": "B",
+    "accepted_answers": [],
+    "numeric_tolerance": null,
+    "common_wrong_answers": [],
+    "rubric": [],
+    "solution": "Increase = 1,000 - 800 = 200. Percentage increase = 200 / 800 × 100 = 25%.",
+    "misconception_tags": [
+      "divides_by_new_value_instead_of_original",
+      "reports_amount_as_percentage",
+      "reports_new_value_as_percentage_of_original"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  },
+  {
+    "key": "FP-PRO-4",
+    "skill_key": "fractions_percentages.problem_solving",
+    "topic_key": "fractions_percentages",
+    "standard_band": "upper_secondary",
+    "difficulty_band": "hard",
+    "difficulty_value": 0.75,
+    "estimated_time_sec": 120,
+    "answer_type": "numeric",
+    "prompt": "A town's population is 5,000. It increases by 20% in one year and then decreases by 25% the next year. What is the population after the two years?",
+    "options": [],
+    "answer_key": "4500",
+    "accepted_answers": [
+      "4500"
+    ],
+    "numeric_tolerance": 0.01,
+    "common_wrong_answers": [
+      {
+        "value": "4750",
+        "misconception_tag": "adds_percent_changes_instead_of_compounding"
+      }
+    ],
+    "rubric": [
+      {
+        "criterion": "Calculates the population after the increase: 5000 × 1.2 = 6000",
+        "weight": 0.4
+      },
+      {
+        "criterion": "Applies the 25% decrease to the new value: 6000 × 0.75",
+        "weight": 0.4
+      },
+      {
+        "criterion": "States the final population, 4500",
+        "weight": 0.2
+      }
+    ],
+    "solution": "After the 20% increase: 5,000 × 1.2 = 6,000. After the 25% decrease: 6,000 × 0.75 = 4,500. (The changes do not simply add: 20% - 25% = -5% would wrongly give 4,750.)",
+    "misconception_tags": [
+      "adds_percent_changes_instead_of_compounding"
+    ],
+    "source": "seed",
+    "generated_by_model": null,
+    "validation_status": "validated",
+    "validation_method": "sympy_verified"
+  }
+]

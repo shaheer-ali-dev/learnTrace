@@ -1,0 +1,99 @@
+[
+  {
+    "key": "linear_equations.concept",
+    "topic_key": "linear_equations",
+    "skill_name": "Understanding equations and solutions",
+    "skill_type": "concept",
+    "description": "Knows what an equation and its solution mean, and that equivalent equations share the same solution.",
+    "prerequisite_skill_keys": [],
+    "order": 1
+  },
+  {
+    "key": "linear_equations.application",
+    "topic_key": "linear_equations",
+    "skill_name": "Solving linear equations",
+    "skill_type": "application",
+    "description": "Solves one-step, two-step and multi-step equations, including brackets, variables on both sides and fractions.",
+    "prerequisite_skill_keys": [
+      "linear_equations.concept"
+    ],
+    "order": 2
+  },
+  {
+    "key": "linear_equations.problem_solving",
+    "topic_key": "linear_equations",
+    "skill_name": "Linear equations in context",
+    "skill_type": "problem-solving",
+    "description": "Forms and solves linear equations from word problems.",
+    "prerequisite_skill_keys": [
+      "linear_equations.application"
+    ],
+    "order": 3
+  },
+  {
+    "key": "quadratic_equations.concept",
+    "topic_key": "quadratic_equations",
+    "skill_name": "Structure of quadratic equations",
+    "skill_type": "concept",
+    "description": "Recognises quadratics and understands roots, factors and the discriminant.",
+    "prerequisite_skill_keys": [
+      "linear_equations.concept"
+    ],
+    "order": 1
+  },
+  {
+    "key": "quadratic_equations.application",
+    "topic_key": "quadratic_equations",
+    "skill_name": "Solving quadratic equations",
+    "skill_type": "application",
+    "description": "Solves quadratics by square roots, factorising and the quadratic formula.",
+    "prerequisite_skill_keys": [
+      "quadratic_equations.concept",
+      "linear_equations.application"
+    ],
+    "order": 2
+  },
+  {
+    "key": "quadratic_equations.problem_solving",
+    "topic_key": "quadratic_equations",
+    "skill_name": "Quadratics in context",
+    "skill_type": "problem-solving",
+    "description": "Forms and solves quadratic equations from geometric and real-world problems.",
+    "prerequisite_skill_keys": [
+      "quadratic_equations.application",
+      "linear_equations.problem_solving"
+    ],
+    "order": 3
+  },
+  {
+    "key": "fractions_percentages.concept",
+    "topic_key": "fractions_percentages",
+    "skill_name": "Equivalence and comparison",
+    "skill_type": "concept",
+    "description": "Understands equivalent fractions and compares fractions, decimals and percentages.",
+    "prerequisite_skill_keys": [],
+    "order": 1
+  },
+  {
+    "key": "fractions_percentages.application",
+    "topic_key": "fractions_percentages",
+    "skill_name": "Fraction and percentage calculations",
+    "skill_type": "application",
+    "description": "Adds, multiplies and divides fractions and finds percentages of quantities.",
+    "prerequisite_skill_keys": [
+      "fractions_percentages.concept"
+    ],
+    "order": 2
+  },
+  {
+    "key": "fractions_percentages.problem_solving",
+    "topic_key": "fractions_percentages",
+    "skill_name": "Multi-step fraction and percentage problems",
+    "skill_type": "problem-solving",
+    "description": "Solves part-whole, discount, percentage change and compound change problems.",
+    "prerequisite_skill_keys": [
+      "fractions_percentages.application"
+    ],
+    "order": 3
+  }
+]

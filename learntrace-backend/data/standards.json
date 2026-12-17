@@ -1,0 +1,16 @@
+[
+  {
+    "key": "lower_secondary",
+    "label": "Lower Secondary",
+    "description": "Grades 6-8 (approx. ages 11-14)",
+    "supported": true,
+    "order": 1
+  },
+  {
+    "key": "upper_secondary",
+    "label": "Upper Secondary",
+    "description": "Grades 9-10 (approx. ages 14-16), e.g. Matric, O Level, IGCSE",
+    "supported": true,
+    "order": 2
+  }
+]

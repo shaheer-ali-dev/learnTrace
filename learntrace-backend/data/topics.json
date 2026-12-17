@@ -1,0 +1,45 @@
+[
+  {
+    "key": "linear_equations",
+    "subject": "Mathematics",
+    "topic_name": "Algebra",
+    "subtopic_name": "Linear Equations in One Variable",
+    "description": "Understanding, solving and applying linear equations in one unknown.",
+    "prerequisite_keys": [],
+    "supported_standards": [
+      "lower_secondary",
+      "upper_secondary"
+    ],
+    "supported": true,
+    "order": 1
+  },
+  {
+    "key": "quadratic_equations",
+    "subject": "Mathematics",
+    "topic_name": "Algebra",
+    "subtopic_name": "Quadratic Equations",
+    "description": "Structure, solution methods and applications of quadratic equations.",
+    "prerequisite_keys": [
+      "linear_equations"
+    ],
+    "supported_standards": [
+      "upper_secondary"
+    ],
+    "supported": true,
+    "order": 2
+  },
+  {
+    "key": "fractions_percentages",
+    "subject": "Mathematics",
+    "topic_name": "Number",
+    "subtopic_name": "Fractions, Decimals and Percentages",
+    "description": "Equivalence, comparison, calculation and multi-step problems with fractions, decimals and percentages.",
+    "prerequisite_keys": [],
+    "supported_standards": [
+      "lower_secondary",
+      "upper_secondary"
+    ],
+    "supported": true,
+    "order": 3
+  }
+]
